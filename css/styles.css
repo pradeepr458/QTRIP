@@ -18,6 +18,7 @@ input:focus {
 a {
   color: inherit !important;
   text-decoration: none !important;
+  
 }
 footer {
   background: #f1f1f1;
@@ -48,15 +49,39 @@ footer {
 /* Layout page CSS */
 /* ================================== */
 
+
+.row > [class*="col-"] > a {
+  display: block;
+  height: 100%;
+}
+
 .tile {
-  /* TODO: MODULE_CARDS */
-  /* 1. Fill in the required properties. */
+  overflow: hidden;
+  border-radius: 15px;
 }
+.tile a {
+  display: block;
+  position: relative;
+  text-decoration: none;
+}
+
 .tile img {
-  /* TODO: MODULE_CARDS */
-  /* 1. Fill in the required properties. */
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.5s ease;
 }
-.tile img:hover {
+.tile:hover img {
+  transform: scale(1.15);
+  filter: brightness(50%);
+}
+.tile {
+
+  position:relative;
+  overflow:hidden;
+  border-radius:15px;
+  height:100%;
   /* TODO: MODULE_CARDS */
   /* 1. Fill in the required properties. */
 }
@@ -65,10 +90,29 @@ footer {
 /* Think about how those in relation to the existing "tile" classes. */
 .tile-text {
   position: absolute;
-  z-index: 1;
-  text-transform: uppercase;
-  letter-spacing: 2px;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 15px;
+  color: #fff;
 }
+
+.tile-text h5,
+.tile-text p {
+  margin: 0;
+  color: #fff;
+}
+
+
+
+
+
+
 .hero-image {
   background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
     url("/assets/hero.jpg");
@@ -77,6 +121,13 @@ footer {
   background-repeat: no-repeat;
   min-height: 300px;
 }
+
+
+.tile-text h5,
+.tile-text p {
+  margin: 0;
+}
+
 
 .hero-image {
   /* Use "linear-gradient" to add a darken background effect to the image (photographer.jpg). This will make the text easier to read */
@@ -87,6 +138,9 @@ footer {
   /* 1. Set a specific height. */
   /* 2. Position and center the image to scale nicely on all screens. */
 }
+
+
+
 
 .hero-subheading {
   font-size: 24px;
