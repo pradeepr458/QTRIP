@@ -186,6 +186,20 @@ footer {
   overflow: hidden;
 }
 
+.adventure-area,
+.sold-out-panel {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.sold-out-panel a {
+  color: #f0ad00;
+  text-decoration: none;
+}
+
+
+
 
 
 .adventure-link:hover .activity-card img {
@@ -210,6 +224,33 @@ footer {
   /* TODO: MODULE_ADVENTURES_GRID */
   /* 1. Fill in the required properties. */
 }
+.adventure-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: filter 0.3s ease;
+}
+
+.adventure-img:hover {
+  filter: brightness(70%);
+}
+.sold-out-banner {
+  position: sticky;
+  top: 20px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.sold-out-banner a {
+  color: #f0ad00;
+  text-decoration: none;
+}
+
+
+
 .adventure-card img:hover {
   /* TODO: MODULE_ADVENTURES_GRID */
   /* 1. Fill in the required properties. */
